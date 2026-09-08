@@ -1,4 +1,12 @@
 # Starter pipeline
+- task: AzureRmWebAppDeployment@5
+  inputs:
+    ConnectionType: 'AzureRM'
+    azureSubscription: 'CCClickOps-Subscription-1(6c399aa8-db3d-47e8-812b-3cc93c4dd0be)'
+    appType: 'webAppLinux'
+    WebAppName: 'rajeevapp'
+    packageForLinux: '$(System.DefaultWorkingDirectory)/**/*.zip'
+    DeploymentTypeLinux: 'oneDeploy'
 # Start with a minimal pipeline that you can customize to build and deploy your code.
 # Add steps that build, run tests, deploy, and more:
 # https://aka.ms/yaml
